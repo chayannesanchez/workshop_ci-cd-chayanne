@@ -21,7 +21,7 @@ Resources:
     DeletionPolicy: Retain
     UpdateReplacePolicy: Retain
     Properties:
-      TableName: contact
+      TableName: contact-chayanne
       AttributeDefinitions:
         - AttributeName: "email"
           AttributeType: "S"
